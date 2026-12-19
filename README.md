@@ -1,4 +1,3 @@
-# Python-Practical-YashChoubey-RU-25-11623
 # Python Practical Assignment
 
 **Name:** Yash Choubey
